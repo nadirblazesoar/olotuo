@@ -1,0 +1,9 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+-Isrc
+-Ivendor
+-Ivendor/cjson
+-Wall
+-Wextra
+-Wno-unused-parameter
+-Wno-c23-extensions
+-DZB_VERSION="dev"
